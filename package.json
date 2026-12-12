@@ -1,0 +1,17 @@
+{
+  "name": "online-classroom-mern",
+  "version": "1.0.0",
+  "description": "He thong Lop hoc Truc tuyen (Online Classroom) - MERN Stack",
+  "scripts": {
+    "install-all": "npm install && npm --prefix server install && npm --prefix client install",
+    "server": "npm --prefix server run dev",
+    "client": "npm --prefix client run dev",
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "start": "concurrently \"npm --prefix server start\" \"npm --prefix client run preview -- --port 5173\"",
+    "seed": "npm --prefix server run seed",
+    "test": "npm --prefix server test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
