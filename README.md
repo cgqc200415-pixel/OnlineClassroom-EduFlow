@@ -102,5 +102,12 @@ npm test
 
 ---
 
-## 4. Báo cáo Tiểu luận
-Xem file báo cáo chi tiết tại `docs/BaoCao_OnlineClassroom.pdf`.
+## 4. Phân quyền người dùng (RBAC)
+
+Hệ thống EduFlow được xây dựng với 3 vai trò chính, mỗi vai trò có quyền truy cập và chức năng riêng:
+
+- **Quản trị viên (Admin):** Quản lý người dùng, phân quyền tài khoản, khóa/mở khóa tài khoản và quản lý toàn bộ khóa học trong hệ thống.
+- **Giảng viên (Teacher):** Tạo và quản lý khóa học, đăng tải tài liệu, tạo bài tập, theo dõi sinh viên và chấm điểm bài nộp.
+- **Sinh viên (Student):** Đăng ký khóa học, xem tài liệu học tập, theo dõi tiến trình, nộp bài tập và xem kết quả đánh giá.
+
+Hệ thống sử dụng JWT để xác thực người dùng và kiểm soát quyền truy cập vào các chức năng tương ứng với từng vai trò.
